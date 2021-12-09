@@ -1,1 +1,2 @@
 * [Compile u-boot and kernel source code of IMX6ULL](https://blog.actorsfit.com/a?ID=01000-4c411cf8-6dca-4cef-be93-f92eb5bc2bf0)
+* [The Linux L4.1.15_2.0.0_GA release on i.MX Dev](https://imxdev.gitlab.io/linux/yocto/l4.1.15_2.0.0_ga/The_Linux_L4.1.15_2.0.0_GA_release/)
